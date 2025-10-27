@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sugar & Bloom</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar container">
+        <div class="logo">
+          <a href="#"><img src="images/logo.png" loading="lazy" /></a>
+        </div>
+        <ul class="navlist" id="navlist">
+          <li><a href="#" class="navlinks active">Home</a></li>
+          <li><a href="#our-speciality" class="navlinks">Our Speciality</a></li>
+          <li><a href="#about" class="navlinks">About</a></li>
+          <li><a href="#menu" class="navlinks">Menu</a></li>
+          <li><a href="#app" class="navlinks">Our App</a></li>
+          <li><a href="#item" class="navlinks">Best Selling Item</a></li>
+          <li><a href="#newsletter" class="navlinks">Newsletter</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <a href="#" class="icons-link"><i class="fa-solid fa-user"></i></a>
+          <a href="#" class="icons-link"
+            ><i class="fa-solid fa-cart-shopping"></i
+          ></a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <div class="burgers"></div>
+          <div class="burgers"></div>
+          <div class="burgers"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section container mint-glow">
+        <div class="content">
+          <div class="watch">
+            <a href="#" class="icons-link"><i class="fa-solid fa-play"></i></a>
+            <h3>Watch Video</h3>
+          </div>
+          <h1>The Perfect Treat for Every Day!</h1>
+          <p>
+            Whisk, swirl, sprinkle, repeat — our cakes burst with joy, color,
+            sweetness, and endless moments of happy indulgence!
+          </p>
+          <div class="btn-container hero-buttons">
+            <button class="primary-btn">Read More</button>
+            <button class="secondary-btn" data-type="bordered-btn">
+              Order Now
+            </button>
+          </div>
+        </div>
+        <div class="image-container">
+          <img src="images/cake.png" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="other-section container" id="our-speciality">
+        <div class="column-container">
+          <h2>Our Speciality</h2>
+          <p data-type="centered-txt">
+            From flaky pastries to chewy cookies, fluffy waffles, and soft
+            breads — our speciality is baked fresh daily with love and joy!
+          </p>
+          <div class="card-container">
+            <div class="card" data-type="category">
+              <img src="images/pastries.png" loading="lazy" />
+              <h3>Pastries</h3>
+            </div>
+            <div class="card" data-type="category">
+              <img src="images/cookies1.png" loading="lazy" />
+              <h3>Cookies</h3>
+            </div>
+            <div class="card" data-type="category">
+              <img src="images/waffle.png" loading="lazy" />
+              <h3>Waffles</h3>
+            </div>
+            <div class="card" data-type="category">
+              <img src="images/bread.png" loading="lazy" />
+              <h3>Bread</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="other-section container" id="about">
+        <div class="row-container">
+          <div class="image-container">
+            <img class="about-image" src="images/cupcakes.png" loading="lazy" />
+          </div>
+          <div class="content">
+            <h2>About <br />Sugar & Bloom</h2>
+            <p>
+              At Sugar & Bloom Cake Shop, every creation is a masterpiece —
+              elegantly designed, richly flavored, and crafted to make life’s
+              sweetest moments unforgettable.
+            </p>
+            <p>
+              Sugar & Bloom Cake Shop sprinkles sweetness everywhere with
+              delicious cakes, cookies, and pastries made fresh daily.
+            </p>
+            <button class="primary-btn">Read More</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="other-section container" id="menu">
+        <div class="column-container">
+          <h2>Our Featured Products</h2>
+          <p data-type="centered-txt">
+            Our featured products are baked with love, blending delightful
+            flavors and artistry to create irresistible treats for every sweet
+            craving.
+          </p>
+          <div class="tabs">
+            <button class="tab active" data-category="all">All</button>
+            <button class="tab" data-category="cake">Cake</button>
+            <button class="tab" data-category="macarons">Macarons</button>
+            <button class="tab" data-category="croissants">Croissants</button>
+          </div>
+
+          <div class="card-container">
+            <div class="card" data-type="item" data-category="cake">
+              <div class="image-part">
+                <img src="images/birthday-cake.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 560/-</h4>
+                <h4>Birthday Cake</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="cake">
+              <div class="image-part">
+                <img src="images/wedding-cake.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 1200/-</h4>
+                <h4>Wedding Cake</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="macarons">
+              <div class="image-part">
+                <img src="images/cookies.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 120/-</h4>
+                <h4>Cookies</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="macarons">
+              <div class="image-part">
+                <img src="images/waffles.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 160/-</h4>
+                <h4>Waffles</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="croissants">
+              <div class="image-part">
+                <img src="images/puff.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 60/-</h4>
+                <h4>Puff</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="cake">
+              <div class="image-part">
+                <img src="images/cake-piece.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 90/-</h4>
+                <h4>Pastries</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="cake">
+              <div class="image-part">
+                <img src="images/pancake.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 260/-</h4>
+                <h4>Pancake</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="cake">
+              <div class="image-part">
+                <img src="images/muffins.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 85/-</h4>
+                <h4>Muffins</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="macarons">
+              <div class="image-part">
+                <img src="images/fudge.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 120/-</h4>
+                <h4>Fudge</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="macarons">
+              <div class="image-part">
+                <img src="images/macarons.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 130/-</h4>
+                <h4>Macarons</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="macarons">
+              <div class="image-part">
+                <img src="images/donut.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 180/-</h4>
+                <h4>Donuts</h4>
+              </div>
+            </div>
+            <div class="card" data-type="item" data-category="croissants">
+              <div class="image-part">
+                <img src="images/croissants.png" loading="lazy" />
+              </div>
+              <div class="detail">
+                <h4>Rs. 70/-</h4>
+                <h4>Croissants</h4>
+              </div>
+            </div>
+          </div>
+          <div class="card-container"></div>
+        </div>
+      </section>
+
+      <section class="other-section container" id="app">
+        <div class="row-container">
+          <div class="content">
+            <h2>
+              App will be coming soon <br />
+              on Play Store
+            </h2>
+            <p>
+              Our Sugar & Bloom app is coming soon — bringing sweet convenience,
+              quick orders, and exclusive offers right to your fingertips!
+            </p>
+            <div class="app-img">
+              <img src="images/app store.png" loading="lazy" />
+              <img src="images/play store.png" loading="lazy" />
+            </div>
+          </div>
+          <div class="image-container">
+            <img src="images/app.png" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="other-section container" id="item">
+        <div class="row-container">
+          <div class="image-container">
+            <img
+              src="images/cakes-img.png"
+              class="best-item-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="content">
+            <h2>Best Selling Item in this Week!</h2>
+            <div class="rating">
+              <h4>Rs 110/-</h4>
+              <img src="images/five star.png" loading="lazy" />
+            </div>
+            <p>
+              Our best-selling pastries are soft, creamy, and freshly baked — a
+              perfect bite of sweetness that melts hearts every single day.
+            </p>
+            <p>
+              Our delicious pastries are our best sellers, freshly baked with
+              buttery layers and rich cream, delivering pure indulgence in every
+              bite.
+            </p>
+            <button class="primary-btn">Buy Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="other-section container" id="newsletter">
+        <div class="column-container">
+          <h2>Subscribe our Newsletter</h2>
+          <p data-type="centered-txt">
+            Subscribe to our newsletter and stay updated with the latest cakes,
+            special offers, and sweet surprises freshly baked just for you!
+          </p>
+          <form class="form-container">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Enter Your Email"
+              autocomplete="off"
+            />
+            <input
+              type="submit"
+              value="Subscribe"
+              class="form-btn primary-btn"
+            />
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="column-container container mint-glow">
+        <div class="card-container">
+          <div class="column">
+            <div class="logo">
+              <a href="#"><img src="images/logo.png" loading="lazy" /></a>
+            </div>
+            <p data-type="balanced-txt">
+              Sugar & Bloom Cake Shop spreads happiness with handcrafted cakes,
+              pastries, and desserts made with love daily.
+            </p>
+            <div class="icons">
+              <a href="#" class="icons-link"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="icons-link"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="#" class="icons-link"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="icons-link"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="column">
+            <h4>Resources</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="footer-links">Resource</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Contact Us</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">FAQ</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Email Support</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">API Documentation</a>
+              </li>
+            </ul>
+          </div>
+          <div class="column">
+            <h4>Menu</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="footer-links">Cupcake</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Cookie</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Sandwich</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Bread</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Waffles</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Wedding Cake</a>
+              </li>
+            </ul>
+          </div>
+          <div class="column">
+            <h4>Services</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="footer-links">Home Delivery</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Office Delivery</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Event</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Birthday</a>
+              </li>
+              <li>
+                <a href="#" class="footer-links">Shop</a>
+              </li>
+            </ul>
+          </div>
+          <div class="column">
+            <h4>Contact</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="icons-link"
+                  ><i class="fa-solid fa-location-dot"></i
+                ></a>
+                <a href="#" class="footer-links"
+                  >M.G. Road, Ghatkopar, Mumbai</a
+                >
+              </li>
+              <li>
+                <a href="#" class="icons-link"
+                  ><i class="fa-solid fa-phone"></i
+                ></a>
+                <a href="#" class="footer-links">+91-9090909090</a>
+              </li>
+              <li>
+                <a href="#" class="icons-link"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+                <a href="#" class="footer-links">sugar&bloom@info.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="line">
+          <h4>&copy;Copyright websphereindia All Rights Reserved</h4>
+        </div>
+      </div>
+    </footer>
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
